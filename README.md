@@ -43,5 +43,6 @@ With more time, I would test how sensitive the results are to my choice of produ
 - [Jupyter Notebook](https://github.com/hazenmontgomery/Retailer-Inventory/blob/main/Final_Program.ipynb)
 - [Original Project](https://github.com/INFORMSJoC/2024.0710)
 - [Data Source](http://localhost:8888/notebooks/Downloads/E3015_Retail_Starter.ipynb)
+
 This project was completed as part of ECON 3015A
 at California Polytechnic State University.

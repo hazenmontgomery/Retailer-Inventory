@@ -40,8 +40,8 @@ There are important limitations. The data are hypothetical, and the product size
 With more time, I would test how sensitive the results are to my choice of product sizes, give leftover units a resale value, check the best plans on a fresh set of simulated demand, and use real sales data to see whether the model's assumptions hold.
 
 ## Project Resources
-- [Jupyter Notebook](insert-notebook-URL)
-- [Original Project](insert-original-project-URL)
-- [Data Source](insert-data-source-URL)
+- [Jupyter Notebook](https://github.com/hazenmontgomery/Retailer-Inventory/blob/main/Final_Program.ipynb)
+- [Original Project](https://github.com/INFORMSJoC/2024.0710)
+- [Data Source](http://localhost:8888/notebooks/Downloads/E3015_Retail_Starter.ipynb)
 This project was completed as part of ECON 3015A
 at California Polytechnic State University.
